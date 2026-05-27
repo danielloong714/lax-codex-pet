@@ -1,0 +1,6 @@
+{
+  "id": "lax",
+  "displayName": "Lax",
+  "description": "使用 image2 根据照片生成的卡通小人桌宠：电脑待机/执行、抱电脑移动、懒懒挥手、惊醒弹跳、托腮等确认、开心成功、伤心失败。",
+  "spritesheetPath": "spritesheet.webp"
+}
