@@ -15,6 +15,10 @@
   <img alt="Validation" src="https://img.shields.io/badge/Validation-Passing-brightgreen">
 </p>
 
+## Poster / 宣传海报
+
+![LaxMate promotional poster](assets/promo-poster.png)
+
 ## Preview / 预览
 
 ![Lax contact sheet](assets/contact-sheet.png)
@@ -55,6 +59,7 @@ lax/
   spritesheet.webp
 assets/
   hero.png
+  promo-poster.png
   contact-sheet.png
   validation.json
 ```
